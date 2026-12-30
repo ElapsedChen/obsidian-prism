@@ -53,12 +53,12 @@
       "kind": "theme",
       "themeId": "borealis",
       "name": "Borealis",
-      "version": "0.2.4",
+      "version": "0.2.5",
       "minPrismVersion": "1.1.2",
-      "url": "https://github.com/RMvdesi/prism-borealis-console/releases/download/v0.2.4/borealis-v0.2.4.zip",
-      "sha256": "a9342fdcb52c12e97995a73a09dcfc415278aeadaf0d7bcf809c6371e2ab3a57",
-      "sizeBytes": 3406327
+      "url": "https://github.com/RMvdesi/prism-borealis-console/releases/download/v0.2.5/borealis-v0.2.5.zip",
+      "sha256": "6a6acc7d43854084c8ea71ad38b5f59c3a31ab5abca4b80071d5c81883c7a2d4",
+      "sizeBytes": 3451678
     }
   ],
-  "updatedAt": "2026-12-28T09:54:44.465Z"
+  "updatedAt": "2026-12-30T11:57:47.710Z"
 }
